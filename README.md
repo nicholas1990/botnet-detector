@@ -93,6 +93,7 @@ botnet-detector/
     ├── split_manifest.py
     ├── stratosphere.json
     ├── stratosphere_names.json
+    ├── cicids2017.json
     └── evaluate.py
 ```
 
@@ -137,6 +138,10 @@ manifest deducendo etichetta e host monitorato (vedi docstring).
 `python -m evaluation.split_manifest MANIFEST evaluation/stratosphere_names.json`
 lo divide in "tuning" e "holdout" per famiglia di malware e per host,
 senza gruppi a cavallo: le soglie si tarano solo su "tuning".
+`evaluation/cicids2017.json` aggiunge 10 postazioni di lavoro normali dalla
+giornata di lunedì di CIC-IDS2017 (solo traffico benigno, con pause), un
+PCAP per host ricavato con `tcpdump -r Monday-WorkingHours.pcap -w OUT
+"tcp and host IP"` (comando e hash nel campo `source`).
 
 Dashboard opzionale: avvia il detector con `--dashboard-db dashboard.db` per
 scrivere i risultati per finestra su SQLite, poi in un secondo terminale

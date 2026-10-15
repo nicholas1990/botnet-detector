@@ -1,0 +1,104 @@
+{
+  "datasets": [
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.5/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.5/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.5",
+      "host_os": "Windows 8.1",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.5\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.5",
+      "split": "holdout"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.8/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.8/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.8",
+      "host_os": "Windows Vista",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.8\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.8",
+      "split": "holdout"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.9/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.9/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.9",
+      "host_os": "Windows 7 Pro",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.9\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.9",
+      "split": "tuning"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.12/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.12/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.12",
+      "host_os": "Ubuntu 16.04 64-bit",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.12\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.12",
+      "split": "holdout"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.14/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.14/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.14",
+      "host_os": "Windows 10 Pro 32-bit",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.14\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.14",
+      "split": "tuning"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.15/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.15/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.15",
+      "host_os": "Windows 10 64-bit",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.15\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.15",
+      "split": "tuning"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.16/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.16/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.16",
+      "host_os": "Ubuntu 16.04 32-bit",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.16\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.16",
+      "split": "holdout"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.17/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.17/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.17",
+      "host_os": "Ubuntu 14.04 64-bit",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.17\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.17",
+      "split": "tuning"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.19/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.19/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.19",
+      "host_os": "Ubuntu 14.04 32-bit",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.19\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.19",
+      "split": "holdout"
+    },
+    {
+      "name": "CIC-IDS2017-Monday-192.168.10.25/Monday-WorkingHours.pcap",
+      "label": "normal",
+      "pcap": "data/samples/cicids2017/CIC-IDS2017-Monday-192.168.10.25/Monday-WorkingHours.pcap",
+      "local_ip": "192.168.10.25",
+      "host_os": "macOS",
+      "source": "https://www.unb.ca/cic/datasets/ids-2017.html (Monday-WorkingHours.pcap, sha256 f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972, filtrato con tcpdump \"tcp and host 192.168.10.25\")",
+      "group": "normal:CIC-IDS2017-Monday-192.168.10.25",
+      "split": "holdout"
+    }
+  ]
+}
